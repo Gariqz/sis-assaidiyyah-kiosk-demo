@@ -1,0 +1,20 @@
+{
+  "name": "Absensi Kiosk — MI Assa'idiyyah Cipanas",
+  "short_name": "Absensi MI",
+  "description": "Simulasi Serverless PWA Tablet Kiosk & Live Monitor Sistem Informasi Madrasah MI Assa'idiyyah Cipanas",
+  "start_url": "./#/kiosk",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#206BC7",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./images/logo-assaidiyyah.png",
+      "sizes": "1269x542",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
